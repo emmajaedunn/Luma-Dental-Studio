@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-brand-blue: #2979B8;
+  --color-brand-blue-light: #DCEFFC;
+  --color-brand-navy: #17324D;
+  --color-brand-aqua: #54C9D5;
+  --color-brand-bg: #F7FBFE;
+  --color-brand-slate: #334A5E;
+  --color-brand-teal: #159A8C;
+  --font-display: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F7FBFE;
+  color: #334A5E;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Manrope', sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  opacity: 0;
+}
+::-webkit-scrollbar:hover {
+  opacity: 1;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #DCEFFC;
+  border-radius: 3px;
+}
+
+.nav-shadow {
+  box-shadow: 0 1px 0 0 rgba(41, 121, 184, 0.1), 0 4px 20px -4px rgba(23, 50, 77, 0.08);
+}
+
+.card-shadow {
+  box-shadow: 0 2px 8px -2px rgba(23, 50, 77, 0.08), 0 8px 24px -8px rgba(23, 50, 77, 0.06);
+}
+
+.card-shadow-md {
+  box-shadow: 0 4px 16px -4px rgba(23, 50, 77, 0.12), 0 16px 40px -12px rgba(23, 50, 77, 0.1);
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, #F7FBFE 0%, #EBF5FD 40%, #DCEFFC 100%);
+}
+
+.gradient-section {
+  background: linear-gradient(180deg, #17324D 0%, #1E4368 100%);
+}
+
+.gradient-booking {
+  background: linear-gradient(135deg, #2979B8 0%, #1E6BAA 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #2979B8 0%, #54C9D5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.whatsapp-bubble-in {
+  background: #ffffff;
+  border-radius: 4px 16px 16px 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.whatsapp-bubble-out {
+  background: #DCF8C6;
+  border-radius: 16px 4px 16px 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.before-after-slider {
+  cursor: ew-resize;
+}
+
+input, select, textarea {
+  font-family: 'Inter', sans-serif;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.float-card {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.pulse-dot { animation: pulse-dot 1.5s ease-in-out infinite; }
+.pulse-dot-2 { animation: pulse-dot 1.5s ease-in-out 0.3s infinite; }
+.pulse-dot-3 { animation: pulse-dot 1.5s ease-in-out 0.6s infinite; }
